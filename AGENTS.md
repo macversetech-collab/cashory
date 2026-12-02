@@ -3,6 +3,11 @@
 ## Project Memory (`MEMORY.md`)
 `MEMORY.md` is this project's shared memory. It does not depend on any AI account or tool (Claude, Codex, Cursor, …).
 
+**Owner preferences:**
+- Reply in Myanmar (Burmese).
+- Review apps against four bars: fast, correct, beautiful, useful.
+- More about the owner: `../AI Memory/owner.md`.
+
 **Start of every task:** read `MEMORY.md`. For recent context, also read the newest files in `../AI Memory/chats/` when that folder is reachable. They hold daily summaries of AI chats.
 
 **End of every task:** update `MEMORY.md` if anything changed. That includes a new decision by the user, a business rule, an infra fact, or a step that was done or is still pending.
